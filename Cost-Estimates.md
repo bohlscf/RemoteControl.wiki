@@ -9,3 +9,5 @@ Chip =
 IR LEDs = 
 
 Wiring = approximately $0
+
+Total Cost = $ _ per remote
