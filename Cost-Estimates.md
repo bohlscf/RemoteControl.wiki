@@ -1,16 +1,16 @@
 **Cost Estimates**
 
-Casts = 
+Casts = $1 
 
-Silicon Switch Pad =
+Silicon Switch Pad = $1
 
-PCB = 
+PCB = $0.83
 
-Chip = 
+Chip = $5
 
-IR LEDs = 
+IR LEDs = $0.20
 
 Wiring = approximately $0
 
-Total Cost = $ _ per remote
+Total Cost = $ 8.03 per remote
 
