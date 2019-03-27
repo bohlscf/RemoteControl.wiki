@@ -1,3 +1,5 @@
+**Cost Estimates**
+
 Casts = 
 
 Silicon Switch Pad =
@@ -11,3 +13,4 @@ IR LEDs =
 Wiring = approximately $0
 
 Total Cost = $ _ per remote
+
