@@ -1,6 +1,6 @@
 **Power Analysis**
 
-Two 1.5 V batteries with 1700 mAh each = 3400 mAh
+My remote would use two 1.5 V batteries with 1700 mAh each = 3400 mAh
 
 IR LED = 20 mA & chip = 250 mA
  
