@@ -1,6 +1,6 @@
-**Cost Estimates**  (Do I need sources)
+**Cost Estimates** 
 
-Casts = $1 
+Casts = $1 (after a machine is bought)
 
 Silicon Switch Pad = $1
 
