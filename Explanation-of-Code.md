@@ -1,5 +1,3 @@
-My Remote control code displays on LEDs how the rc-5 protocol would look if you could see it. Here is an example of what the rc-5 protocol looks like:
+My Remote control code displays on LEDs how the rc-5 protocol would look if you could see it. An example of the protocol can be found in the "rc-5 protocol example" or [here](https://www.sbprojects.net/knowledge/ir/rc5.php).My example uses a green LED to show the high pulses and a red LED to show the low pulses. The yellow LED shows the start of each new bit.
 
-
-
-The green LED shows the high pulses and the red LED shows the low pulses. 
+A video of the project can be found here.
